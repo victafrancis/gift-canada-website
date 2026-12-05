@@ -1,0 +1,37 @@
+# GitHub Pages builds this site with Jekyll automatically when main is pushed.
+title: GIFT Canada
+tagline: Giving hope to the community
+description: >-
+  GIFT Canada (Gateway International Fellowship of Toronto) is a registered Canadian Christian charity.
+  Since 2006 our missionaries and volunteer teams have served families in need through health care,
+  farming, education and the local church.
+url: https://giftcanada.org
+charity_number: 867022022 RR 0001
+email: gifttoronto.org@gmail.com
+phone: 416-577-9456
+address: 27 Coltman Crescent, Toronto, ON M1B 2A3
+mailing_address: "27 Coltman Cres., Scarborough, Ontario, Canada M1B 2A3"
+canadahelps: https://www.canadahelps.org/en/charities/gateway-international-fellowship-of-toronto/
+paypal_button_id: LJMSQ2AQDEALC
+subscribe_api: https://www.campmoses.org/api/subscribe
+
+# Each missionary is one file in _missionaries/ (see README-missionaries.md)
+collections:
+  missionaries:
+    output: true
+    permalink: /missionaries/:name/
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: page }
+  - scope: { path: "", type: missionaries }
+    values: { layout: missionary }
+
+exclude:
+  - templates
+  - README.txt
+  - README-missionaries.md
+  - CHANGELOG.md
+  - LICENSE.txt
+  - vercel.json
+  - .vscode
