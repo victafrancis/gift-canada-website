@@ -54,7 +54,7 @@ p { margin: 0 0 1em; }
 .btn-row { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 1.5rem; }
 
 /* Header */
-.site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--line); }
+.site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 78px; }
 .brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--ink); }
 .brand img { width: 56px; height: 56px; }
@@ -201,6 +201,7 @@ details p { margin: .7rem 0 0; color: var(--muted); }
 .designation-list { list-style: none; padding: 0; display: grid; gap: .8rem; }
 .designation-list li { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.2rem; display: flex; justify-content: space-between; gap: 1rem; align-items: center; flex-wrap: wrap; scroll-margin-top: 100px; }
 .designation-list li:target { border-color: var(--red); box-shadow: 0 0 0 3px rgba(179,55,45,.2); }
+.designation-list li:target::before { content: "The gift you chose"; flex-basis: 100%; font-size: .95rem; font-weight: 700; color: var(--red); margin-bottom: -.4rem; }
 .designation-list strong { font-size: 1.15rem; }
 .designation-list code { font-family: var(--sans); background: var(--teal-soft); color: var(--teal-dark); padding: .2em .6em; border-radius: 6px; font-weight: 700; }
 .notice { background: var(--teal-soft); border-radius: var(--radius); padding: 1.3rem 1.5rem; }
