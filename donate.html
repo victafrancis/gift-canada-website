@@ -62,47 +62,39 @@
     }
     </script>
     <title>Donate to GIFT Canada - Support Humanitarian Aid & Medical Missions</title>
-    <!-- Core CSS -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/font-awesome.min.css" rel="stylesheet">
-    <link href="css/animate.min.css" rel="stylesheet">
-    <link href="css/owl.carousel.css" rel="stylesheet">
-    <link href="css/owl.transitions.css" rel="stylesheet">
-    <link href="css/prettyPhoto.css" rel="stylesheet">
-    <link href="css/main-events.css" rel="stylesheet">
-    <link href="css/responsive.css" rel="stylesheet">
     <!-- Favicon Icons -->
-    <!-- [Favicon links remain unchanged] -->
-    <link rel="apple-touch-icon" sizes="57x57" href="assets/favicon_io/apple-icon-57x57.png">
-    <link rel="icon" type="image/png" sizes="192x192"  href="assets/favicon_io/android-icon-192x192.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon_io/favicon-96x96.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_io/favicon-16x16.png">
-    <!-- [Other favicon links...] -->
-    <link rel="manifest" href="assets/favicon_io/manifest.json">
-    <meta name="msapplication-TileColor" content="#ffffff">
-    <meta name="msapplication-TileImage" content="assets/favicon_io/ms-icon-144x144.png">
+    <link rel="icon" href="./assets/favicon_io/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon_io/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon_io/apple-touch-icon.png">
+    <link rel="manifest" href="./assets/favicon_io/site.webmanifest">
     <meta name="theme-color" content="#ffffff">
-    
-    <!-- Custom CSS for Donate Page -->
+
     <link href="./assets/css/main.css" rel="stylesheet">
     <link href="./assets/css/donate.css" rel="stylesheet">
-    
-    <!--[if lt IE 9]>
-    <script src="js/html5shiv.js"></script>
-    <script src="js/respond.min.js"></script>
-    <![endif]-->
 </head>
 <body id="donate" class="donate-page">
-    <header id="header" class="">
+    <header id="header">
         <h1 id="logo"><a href="/">GIFT Canada<span> Giving HOPE to the Community</span></a></h1>
+        <nav id="nav">
+            <ul>
+                <li class="current"><a href="/#main">About Us</a></li>
+                <li class="current"><a href="/history">Our History</a></li>
+                <li class="current"><a href="/#cta">Contact</a></li>
+                <li class="current"><a href="/newsletters">Newsletters</a></li>
+                <li class="current"><a href="https://campmoses.org" target="_blank" rel="noopener">Camp Moses</a></li>
+                <li class="current nav-donate"><a href="/donate">Donate</a></li>
+            </ul>
+        </nav>
     </header>
     <section id="donate-section">
         <div class="container">
             <div class="section-header margin-bottom-px">
-                <h2 class="section-title text-center wow fadeInDown">Support Gift Canada</h2>
+                <h2 class="section-title text-center">Support GIFT Canada</h2>
                     <a href="/"><img src="./images/gift-logo.png" alt="Gift Canada Logo" class="small-logo"></a>
-                <h3 class="text-center wow fadeInDown">Your generous donations help us continue our mission.</h3>
+                <h3 class="text-center">Your generous donations help us continue our mission.</h3>
+                <p class="donate-trust text-center">GIFT (Gateway International Fellowship of Toronto) is a registered Canadian charity, no. 867022022 RR 0001. Every donation receives an official tax receipt. Gifts to Camp Moses in Tapaz, Capiz also go through GIFT.</p>
+                <p class="donate-yearend text-center"><strong>Give by December 31 to receive a receipt for this tax year.</strong></p>
             </div>
 
             <div class="donation-grid">
@@ -167,7 +159,7 @@
                                         <li>Email Address</li>
                                         <li>Home Address</li>
                                     </ul>
-                                    <p><em>We kindly ask for this information to send your tax-deductible receipt.</em></p>
+                                    <p><em>We kindly ask for this information to send your official tax receipt.</em></p>
                                 </div>
                             </div>
                         </div>
@@ -205,6 +197,25 @@
         </div>
     </section>
 
+    <!-- Footer -->
+    <footer id="footer">
+        <nav id="nav-footer">
+            <ul>
+                <li><a href="/#main">About Us</a></li>
+                <li><a href="/donate">Donate</a></li>
+                <li><a href="/newsletters">Newsletters</a></li>
+                <li><a href="https://campmoses.org" target="_blank" rel="noopener">Camp Moses</a></li>
+                <li><a href="/history">Our History</a></li>
+                <li><a href="/#cta">Contact</a></li>
+            </ul>
+        </nav>
+        <ul class="copyright">
+            <li>&copy; <span class="copyright-year">2026</span> GIFT Canada (Gateway International Fellowship of Toronto)</li>
+            <li>Registered Canadian charity no. 867022022 RR 0001</li>
+            <li>Camp Moses in Tapaz, Capiz is a GIFT Canada project</li>
+        </ul>
+    </footer>
+
     <!-- JavaScript Files -->
     <script src="./assets/js/jquery.min.js"></script>
     <script src="./assets/js/jquery.dropotron.min.js"></script>
@@ -214,16 +225,6 @@
     <script src="./assets/js/breakpoints.min.js"></script>
     <script src="./assets/js/util.js"></script>
     <script src="./assets/js/main.js"></script>
-    <script>
-        // Remove hamburger nav UI — not needed on the donation page.
-        // Runs after all scripts (including main.js) to catch any injected elements.
-        window.addEventListener('load', function() {
-            ['navButton', 'navPanel'].forEach(function(id) {
-                var el = document.getElementById(id);
-                if (el) el.parentNode.removeChild(el);
-            });
-        });
-    </script>
 
     <!-- PayPal Donation SDK -->
     <script src="https://www.paypalobjects.com/donate/sdk/donate-sdk.js" charset="UTF-8"></script>
