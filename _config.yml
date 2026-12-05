@@ -34,4 +34,8 @@ exclude:
   - CHANGELOG.md
   - LICENSE.txt
   - vercel.json
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
   - .vscode
