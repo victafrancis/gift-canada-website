@@ -233,3 +233,8 @@
 
 /* Bootstrap is gone; keep its centering helper */
 .donate-page .text-center { text-align: center; }
+
+/* Phones: keep text and cards off the screen edges */
+@media (max-width: 767px) {
+    .donate-page #donate-section > .container { padding-left: 16px; padding-right: 16px; }
+}

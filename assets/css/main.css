@@ -3672,7 +3672,7 @@ hr {
 .whats-new-num { font-size: 2em; font-weight: 700; color: #12576C; margin: 0.4em 0 0; line-height: 1.2; }
 .whats-new-label { margin: 0; color: #3a4447; }
 .whats-new-scholarship { text-align: left; align-items: center; margin-bottom: 2em; }
-.whats-new-scholarship img { border-radius: 10px; border-left: 4px solid #EE6C5E; }
+.whats-new-scholarship img { border-radius: 10px; }
 .newsletter-card { text-align: left; }
 .apply-box { margin-top: 2.5em; padding: 1.5em 1.75em; background: #faf7ef; border: 1px solid #e6dfcb; border-left: 4px solid #12576C; border-radius: 10px; }
 .apply-box h3 { color: #12576C; font-weight: 700; margin-bottom: 0.4em; }
@@ -3690,3 +3690,35 @@ hr {
 .newsletter-card { margin-bottom: 2.5em; }
 .newsletter-card .newsletter-actions { margin-bottom: 0; }
 #newsletters > .buttons, .whats-new > .buttons, #videos > .buttons { margin-top: 1em; }
+
+/* ---- 2026-12 polish (phone and desktop review) ---- */
+/* Buttons use the site font (a <button> doesn't inherit it by itself) */
+button { font-family: inherit; }
+/* Place line: plain sentence, not an all-caps label */
+.whats-new-kicker { text-transform: none; letter-spacing: 0; font-weight: 600; font-size: 1em; color: #c4554a; }
+/* Animal cards: equal heights; three across on phones too */
+.whats-new-cards > div { display: flex; }
+.whats-new-card { width: 100%; }
+@media screen and (max-width: 736px) {
+	.whats-new-card { margin-bottom: 0.5em; padding-bottom: 0.6em; }
+	.whats-new-card img { height: 5.5em; object-fit: cover; }
+	.whats-new-num { font-size: 1.5em; }
+	.whats-new-label { font-size: 0.8em; line-height: 1.35; }
+}
+/* Newsletter cards: title first, date quiet, buttons lined up at the bottom */
+.newsletter-col { display: flex; }
+.newsletter-card { flex: 1; display: flex; flex-direction: column; }
+.newsletter-card h3 { font-weight: 700; color: #12576C; font-size: 1.2em; margin-bottom: 0.2em; }
+.newsletter-card .newsletter-date { font-size: 0.9em; color: #7c8081; margin-bottom: 0.8rem; }
+.newsletter-card .newsletter-actions { margin-top: auto; padding-top: 0.5rem; }
+/* One blog post: centred instead of stuck on the left */
+#blogs .row { justify-content: center; }
+/* Phones: no justified text (it leaves big gaps between words), buttons centred */
+@media screen and (max-width: 736px) {
+	p { text-align: inherit; }
+	.newsletter-card, .newsletter-card header { text-align: center; }
+	.wrapper.special-alt ul.buttons, .wrapper.special-alt ul.buttons li { text-align: center; }
+	#footer .copyright li { line-height: 1.6; }
+}
+/* About Us photo collage: centred, not stuck on the left */
+.mission-collage { display: block; margin: 1.5em auto 2em; max-width: 600px; width: 100%; }
