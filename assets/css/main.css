@@ -3685,3 +3685,8 @@ hr {
 .subscribe-msg.ok { color: #c8f0d8; }
 .subscribe-msg.error { color: #ffd0c8; }
 .subscribe-note { font-size: 0.8em; opacity: 0.8; margin: 0.5em 0 0; }.whats-new .whats-new-card p { text-align: center; padding: 0 0.5em; }
+
+/* Space between stacked newsletter cards and buttons on phones */
+.newsletter-card { margin-bottom: 2.5em; }
+.newsletter-card .newsletter-actions { margin-bottom: 0; }
+#newsletters > .buttons, .whats-new > .buttons, #videos > .buttons { margin-top: 1em; }
