@@ -1,3 +1,7 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "framework": null,
+  "installCommand": "bundle config set --local path vendor/bundle && bundle install",
+  "buildCommand": "bundle exec jekyll build",
+  "outputDirectory": "_site"
 }

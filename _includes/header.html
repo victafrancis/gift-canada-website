@@ -1,0 +1,23 @@
+{% assign here = page.url | replace: '.html', '' %}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="GIFT Canada home">
+      <img src="/images/gift-logo.png" alt="" width="56" height="56">
+      <span class="brand-text"><strong>GIFT Canada</strong><span>Giving hope to the community</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-icon" aria-hidden="true"></span> Menu
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/about"{% if here == '/about' or here == '/history' %} aria-current="page"{% endif %}>About</a></li>
+        <li><a href="/missionaries/"{% if here contains '/missionaries' %} aria-current="page"{% endif %}>Our Missionaries</a></li>
+        <li><a href="/apply"{% if here == '/apply' %} aria-current="page"{% endif %}>Apply</a></li>
+        <li><a href="/news/"{% if here == '/news/' %} aria-current="page"{% endif %}>News</a></li>
+        <li><a href="/prayer"{% if here == '/prayer' %} aria-current="page"{% endif %}>Prayer Partners</a></li>
+        <li><a href="/presentations"{% if here == '/presentations' %} aria-current="page"{% endif %}>Presentations</a></li>
+        <li class="nav-give"><a class="btn btn-give" href="/donate"{% if here == '/donate' %} aria-current="page"{% endif %}>Donate</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>

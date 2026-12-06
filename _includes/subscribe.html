@@ -1,0 +1,8 @@
+{% comment %}Email sign-up. Posts to the Camp Moses site, which adds the address to the Sender list "Website sign-ups".{% endcomment %}
+<form class="subscribe-form" data-subscribe novalidate>
+  <label for="sub-email-{{ include.id | default: 'main' }}" class="sr-only">Your email address</label>
+  <input id="sub-email-{{ include.id | default: 'main' }}" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+  <button type="submit" class="btn btn-give">{{ include.button | default: 'Sign up' }}</button>
+  <p class="subscribe-msg" role="status" aria-live="polite"></p>
+</form>
+<p class="small-note">We respect your privacy. Unsubscribe at any time.</p>

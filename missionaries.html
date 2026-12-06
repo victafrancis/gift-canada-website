@@ -1,0 +1,33 @@
+---
+title: Our missionaries
+permalink: /missionaries/
+description: Meet the missionaries GIFT Canada sends and supports, and give or pray for their work.
+hero_title: Our missionaries
+hero_intro: GIFT is growing, and new missionaries are joining us. Get to know each one, pray for them, and support their ministry through GIFT.
+---
+{% assign missionaries = site.missionaries | sort: "order" %}
+<section class="section">
+  <div class="wrap">
+    <div class="grid grid-3">
+      {% for m in missionaries %}
+      <a class="card card-link mcard" href="{{ m.url }}">
+        <img class="card-img" src="{{ m.photo }}" alt="{{ m.name }}">
+        <div class="card-body">
+          <h3>{{ m.name }}</h3>
+          <p class="card-meta">{{ m.focus }}</p>
+          <p>{{ m.summary }}</p>
+          <span class="btn btn-outline">Read more and support</span>
+        </div>
+      </a>
+      {% endfor %}
+      <div class="card mcard-soon">
+        <h3>More missionaries joining soon</h3>
+        <p>Their stories will appear here as they begin. Feeling called to serve?</p>
+        <a class="btn btn-outline" href="/apply">Apply to join GIFT</a>
+      </div>
+    </div>
+    <div class="notice" style="margin-top:2.5rem">
+      <p style="margin:0">Gifts for a missionary go through GIFT Canada and receive an official tax receipt. They are used for that missionary's ministry as GIFT directs; as Canadian charity law requires, GIFT keeps final say over how donated funds are used.</p>
+    </div>
+  </div>
+</section>

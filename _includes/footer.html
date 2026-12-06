@@ -1,0 +1,38 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-name">GIFT Canada</p>
+      <p>Gateway International Fellowship of Toronto, a registered Canadian charity, no. {{ site.charity_number }}. Official tax receipts are issued for gifts to GIFT and its missionaries and projects.</p>
+    </div>
+    <div>
+      <p class="footer-head">Visit</p>
+      <ul>
+        <li><a href="/about">About GIFT</a></li>
+        <li><a href="/missionaries/">Our missionaries</a></li>
+        <li><a href="/history">Mission trips since 2006</a></li>
+        <li><a href="/news/">News and newsletters</a></li>
+        <li><a href="https://campmoses.org">Camp Moses</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-head">Get involved</p>
+      <ul>
+        <li><a href="/donate">Donate</a></li>
+        <li><a href="/prayer">Become a prayer partner</a></li>
+        <li><a href="/apply">Become a missionary</a></li>
+        <li><a href="/presentations">Schedule a presentation</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-head">Contact</p>
+      <ul>
+        <li><a href="tel:+1{{ site.phone | remove: '-' }}">{{ site.phone }}</a></li>
+        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        <li>{{ site.address }}</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p>&copy; {{ site.time | date: '%Y' }} GIFT Canada (Gateway International Fellowship of Toronto). Registered Canadian charity no. {{ site.charity_number }}.</p>
+  </div>
+</footer>
