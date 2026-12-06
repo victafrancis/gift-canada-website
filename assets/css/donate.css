@@ -1,13 +1,22 @@
-/* Hide JS-injected hamburger menu on the donate page */
-.donate-page #navButton,
-.donate-page #navPanel {
-    display: none;
-}
-
-/* Ensure the donate-page has a light background and adequate padding */
+/* Light background; the top padding leaves room for the site header and menu */
 .donate-page {
     background-color: #f9f9f9;
-    padding: 60px 0;
+    padding: 110px 0 0;
+}
+
+.donate-page #donate-section {
+    padding-bottom: 60px;
+}
+
+.donate-trust {
+    max-width: 760px;
+    margin: 0 auto 0.75em;
+    color: #444;
+}
+
+.donate-yearend {
+    margin: 0 auto 2em;
+    color: #12576C;
 }
 
 /* Section Header */
@@ -220,4 +229,12 @@
         width: 220px;
         height: auto;
     }
+}
+
+/* Bootstrap is gone; keep its centering helper */
+.donate-page .text-center { text-align: center; }
+
+/* Phones: keep text and cards off the screen edges */
+@media (max-width: 767px) {
+    .donate-page #donate-section > .container { padding-left: 16px; padding-right: 16px; }
 }
