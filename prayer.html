@@ -1,0 +1,32 @@
+---
+title: Prayer partners
+description: Pray with GIFT Canada. Sign up to receive news and prayer requests from our missionaries.
+hero_title: Become a prayer partner
+hero_intro: Every mission begins and continues in prayer. Join the people who pray for GIFT's missionaries, teams and the families they serve.
+---
+{% assign missionaries = site.missionaries | sort: "order" %}
+<section class="section">
+  <div class="wrap grid grid-2" style="align-items:start;gap:3rem">
+    <div class="prose">
+      <h2>Pray with us today</h2>
+      <ul class="check-list">
+        <li>For our missionaries: health, strength and fruitful ministry.</li>
+        <li>For the families, children and farmers we serve, and for open hearts.</li>
+        <li>For Camp Moses, its camps and retreats, and the next stage of building.</li>
+        <li>For new missionaries joining GIFT, and for the people who will support them.</li>
+        <li>For GIFT's volunteers, board and donors in Canada.</li>
+      </ul>
+      {% for m in missionaries %}{% if m.prayer %}
+      <h3 style="margin-top:1.5em">For {{ m.short_name | default: m.name }}</h3>
+      <ul class="check-list">{% for item in m.prayer %}<li>{{ item }}</li>{% endfor %}</ul>
+      <p><a href="{{ m.url }}">Read about {{ m.short_name | default: m.name }}</a></p>
+      {% endif %}{% endfor %}
+    </div>
+    <div class="signup-box">
+      <h2>Join the prayer list</h2>
+      <p>Get news and prayer requests from GIFT's missionaries by email, a few times a year.</p>
+      {% include subscribe.html id="prayer" button="Join the prayer list" %}
+      <p style="margin-top:1.5rem">You can also send a prayer request or a note of encouragement to <a href="mailto:{{ site.email }}?subject=Prayer">{{ site.email }}</a>.</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,36 @@
+---
+layout: default
+---
+<section class="profile-hero">
+  <div class="wrap profile-grid">
+    <img class="profile-photo" src="{{ page.photo }}" alt="{{ page.name }}">
+    <div>
+      <p class="crumb"><a href="/missionaries/">Our missionaries</a></p>
+      <h1>{{ page.name }}</h1>
+      <p class="profile-focus">{{ page.focus }}</p>
+      {% if page.since %}<p class="profile-since">Serving with GIFT since {{ page.since }}</p>{% endif %}
+      <div class="btn-row">
+        <a class="btn btn-give btn-lg" href="/donate#give-{{ page.slug }}">Support {{ page.short_name | default: page.name }}</a>
+        <a class="btn btn-outline btn-lg" href="/prayer">Pray with us</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap narrow prose">
+    <h2>About {{ page.short_name | default: page.name }}</h2>
+    {{ content }}
+    {% if page.prayer %}
+    <h2>How you can pray</h2>
+    <ul class="check-list">
+      {% for item in page.prayer %}<li>{{ item }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+    <div class="give-box">
+      <h2>Support {{ page.short_name | default: page.name }}</h2>
+      <p>Give through GIFT Canada and add <strong>&ldquo;{{ page.designation }}&rdquo;</strong> in the message, memo or note. Every gift is receipted by GIFT Canada, a registered Canadian charity.</p>
+      <p class="small-note">Gifts for a missionary are used for their ministry as GIFT directs. As Canadian charity law requires, GIFT keeps final say over how donated funds are used.</p>
+      <a class="btn btn-give btn-lg" href="/donate#give-{{ page.slug }}">See ways to give</a>
+    </div>
+  </div>
+</section>

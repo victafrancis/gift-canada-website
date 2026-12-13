@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{% if page.hero_title %}
+<section class="page-hero{% if page.hero_image %} has-image{% endif %}">
+  {% if page.hero_image %}<img class="page-hero-img" src="{{ page.hero_image }}" alt="">{% endif %}
+  <div class="wrap page-hero-text">
+    <h1>{{ page.hero_title }}</h1>
+    {% if page.hero_intro %}<p class="lead">{{ page.hero_intro }}</p>{% endif %}
+  </div>
+</section>
+{% endif %}
+{{ content }}

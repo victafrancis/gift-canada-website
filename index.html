@@ -1,569 +1,161 @@
-<!DOCTYPE HTML>
-<!--
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>GIFT Canada - Registered Canadian Charity | Toronto Non-Profit Organization</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<link rel="stylesheet" href="./assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="./assets/css/noscript.css" /></noscript>
-		<link rel="icon" href="./assets/favicon_io/favicon.ico" type="image/x-icon">
-		<link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon_io/favicon-32x32.png">
-		<link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon_io/favicon-16x16.png">
-		<link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon_io/apple-touch-icon.png">
-		<link rel="manifest" href="./assets/favicon_io/site.webmanifest">
-		<meta name="description" content="GIFT Canada - Registered Canadian charity based in Toronto providing humanitarian aid, medical missions, and disaster relief to communities in need. Donate today and make a difference.">
-		<meta name="author" content="Francis Victa">
-		<meta name="keywords" content="gift canada, canadian charity, toronto non-profit, registered charity, humanitarian aid canada, medical missions toronto, philippine relief canada, disaster relief, donate to philippines, christian charity toronto, international missions canada">
-		<meta property="og:title" content="GIFT Canada - Registered Canadian Charity | Humanitarian Aid & Medical Missions">
-		<meta property="og:description" content="GIFT Canada is a registered Canadian charity in Toronto providing humanitarian aid, medical missions, and disaster relief. Support our missions to help communities in need.">
-		<meta property="og:image" content="https://giftcanada.org/images/social-card.jpg">
-		<meta property="og:image:width" content="1200">
-		<meta property="og:image:height" content="630">
-		<meta property="og:image:type" content="image/jpeg">
-		<meta property="og:url" content="https://giftcanada.org">
-		<meta property="og:type" content="website">
-		<meta property="og:site_name" content="GIFT Canada - Giving Hope to the Community">
-		<meta name="twitter:card" content="summary_large_image">
-		<meta name="twitter:title" content="GIFT Canada - Registered Canadian Charity | Humanitarian Aid & Medical Missions">
-		<meta name="twitter:description" content="GIFT Canada is a registered Canadian charity in Toronto providing humanitarian aid, medical missions, and disaster relief. Support our missions to help communities in need.">
-		<meta name="twitter:image" content="https://giftcanada.org/images/social-card.jpg">
-		<meta name="robots" content="index, follow">
-		<meta name="language" content="English">
-		<meta name="geo.region" content="CA-ON">
-		<meta name="geo.placename" content="Toronto">
-		<meta name="geo.position" content="43.6532;-79.3832">
-		<meta name="ICBM" content="43.6532, -79.3832">
-		<link rel="canonical" href="https://giftcanada.org/">
-		<script type="application/ld+json">
-		{
-			"@context": "https://schema.org",
-			"@type": "NonprofitOrganization",
-			"name": "GIFT Canada",
-			"alternateName": "Gateway International Fellowship of Toronto",
-			"url": "https://giftcanada.org",
-			"logo": "https://giftcanada.org/images/gift-logo.png",
-			"description": "GIFT Canada is a registered Canadian charity based in Toronto providing humanitarian aid, medical missions, and disaster relief to communities in need.",
-			"foundingDate": "2006",
-			"address": {
-				"@type": "PostalAddress",
-				"addressCountry": "CA",
-				"addressRegion": "ON",
-				"addressLocality": "Toronto"
-			},
-			"contactPoint": {
-				"@type": "ContactPoint",
-				"telephone": "+1-416-577-9456",
-				"email": "gifttoronto.org@gmail.com",
-				"contactType": "customer service"
-			},
-			"sameAs": [
-				"https://www.youtube.com/channel/UCX01XfT1IQc"
-			],
-			"nonprofitStatus": "Registered Charity",
-			"areaServed": {
-				"@type": "Country",
-				"name": "Canada"
-			},
-			"knowsAbout": [
-				"Humanitarian Aid",
-				"Medical Missions",
-				"Disaster Relief",
-				"Community Development",
-				"Philippine Relief",
-				"Organic Farming",
-				"Health Education",
-				"Education Support"
-			]
-		}
-		</script>
-	</head>
-	<body class="index is-preload">
-		<div id="page-wrapper">
+---
+title: Giving hope to the community
+description: GIFT Canada is a registered Canadian Christian charity. Meet our missionaries, see our work since 2006, and give, pray or serve with us.
+---
+{% assign missionaries = site.missionaries | sort: "order" %}
+<section class="home-hero">
+  <img src="/images/site/team.jpg" alt="A GIFT Canada mission team in their green GIFT shirts" fetchpriority="high">
+  <div class="wrap">
+    <h1>Giving hope to the community</h1>
+    <p>GIFT Canada is a Canadian Christian charity. Since 2006 our missionaries and volunteer teams have brought health care, food, education and the good news of Jesus to families in need.</p>
+    <div class="btn-row">
+      <a class="btn btn-give btn-lg" href="/donate">Give to GIFT</a>
+      <a class="btn btn-light btn-lg" href="/missionaries/">Meet our missionaries</a>
+    </div>
+  </div>
+</section>
 
-			<!-- Header -->
-				<header id="header" class="alt">
-					<h1 id="logo"><a href="/">GIFT Canada<span> Giving HOPE to the Community</span></a></h1>
-					<nav id="nav">
-						<ul>
-							<li class="current"><a class="scrolly" href="#main">About Us</a></li>
-							<li class="current"><a href="/history">Our History</a></li>
-							<li class="current"><a class="scrolly" href="#cta">Contact</a></li>
-							<li class="current"><a href="/newsletters">Newsletters</a></li>
-							<li class="current"><a href="https://campmoses.org" target="_blank" rel="noopener">Camp Moses</a></li>
-							<li class="current nav-donate"><a href="/donate">Donate</a></li>
-						</ul>
-					</nav>
-				</header>
+<section class="trust" aria-label="About GIFT Canada">
+  <div class="wrap trust-grid">
+    <div><strong>Registered charity</strong><span>Canadian charity no. {{ site.charity_number }}</span></div>
+    <div><strong>Official tax receipts</strong><span>For every gift from a Canadian donor</span></div>
+    <div><strong>Serving since 2006</strong><span>Medical missions, relief and community work</span></div>
+    <div><strong>Volunteer board</strong><span>Every board member serves without pay</span></div>
+  </div>
+</section>
 
-			<!-- Banner -->
-				<section id="banner">
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Meet our missionaries</h2>
+      <p>GIFT is growing. These are the people we send and support. Each one has a page where you can learn about their work, pray for them and give toward their ministry.</p>
+    </div>
+    <div class="grid grid-3">
+      {% for m in missionaries %}
+      <a class="card card-link mcard" href="{{ m.url }}">
+        <img class="card-img" src="{{ m.photo }}" alt="{{ m.name }}">
+        <div class="card-body">
+          <h3>{{ m.name }}</h3>
+          <p>{{ m.summary }}</p>
+          <span class="btn btn-outline">Read more and support</span>
+        </div>
+      </a>
+      {% endfor %}
+      <div class="card mcard-soon">
+        <h3>More missionaries joining soon</h3>
+        <p>New missionaries are joining GIFT. Their stories will appear here as they begin.</p>
+        <a class="btn btn-outline" href="/apply">Become a GIFT missionary</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-					<!--
-						".inner" is set up as an inline-block so it automatically expands
-						in both directions to fit whatever's inside it. This means it won't
-						automatically wrap lines, so be sure to use line breaks where
-						appropriate (<br />).
-					-->
-					<div class="inner">
+<section class="section section-cream">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Our work</h2>
+      <p>Every person is created by God with dignity and worth. GIFT cares for body, mind, soul and spirit through four kinds of work.</p>
+    </div>
+    <div class="work">
+      <div class="card">
+        <img class="card-img" src="/images/site/story-dental.jpg" alt="A GIFT volunteer giving dental care to a child">
+        <div class="card-body"><h3>Health</h3><p>Medical and dental missions, eye exams, health teaching, and clean water and sanitation.</p></div>
+      </div>
+      <div class="card">
+        <img class="card-img" src="/images/campmoses/ducks.jpg" alt="Egg-laying ducks ready for local farmers">
+        <div class="card-body"><h3>Farming</h3><p>Organic farming teaching, a model farm, animals for families to raise, and small loans for farmers.</p></div>
+      </div>
+      <div class="card">
+        <img class="card-img" src="/images/site/first-group.jpg" alt="Children and families gathered for a camp program">
+        <div class="card-body"><h3>Church</h3><p>Planting local churches and supporting church workers, so faith keeps growing after a team goes home.</p></div>
+      </div>
+      <div class="card">
+        <img class="card-img" src="/images/site/kids-gifts.jpg" alt="Children holding up their new school supplies">
+        <div class="card-body"><h3>Education</h3><p>Scholarships, school supplies for children, adult education and support for local teachers.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-						<header>
-							<img src="./images/gift-logo.png" alt="Gift Canada Logo" id="logo-image">
-						</header>
-						<p><strong>Welcome to GIFT.</strong>
-						<br />
-						Helping families in Tapaz, Capiz
-						<br />
-						grow food, learn and stay healthy,
-						<br />
-						regardless of gender, age or race.</p>
-						<footer>
-							<ul class="buttons stacked">
-								<li><a href="/donate" class="button primary fit">Donate</a></li>
-								<li><a href="#whats-new" class="button fit scrolly">What's New</a></li>
-								<li><a href="#cta" class="button fit scrolly">Contact Us</a></li>
-							</ul>
-						</footer>
+<section class="section">
+  <div class="wrap feature">
+    <img src="/images/site/bridge-gazebo.jpg" alt="The bamboo bridge and gazebo at Camp Moses">
+    <div>
+      <h2>Camp Moses, a GIFT project</h2>
+      <p class="lead">Since 2018, GIFT has been building Camp Moses, a family camp and retreat centre made with local bamboo and local workers.</p>
+      <p>Three cottages and a gazebo are finished. Children's camps, youth retreats and family stays happen there, and it is the base for our newest work: animals for local farmers, a student scholarship and a church plant in the mountains.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://campmoses.org">Visit campmoses.org</a>
+        <a class="btn btn-outline" href="/donate#give-camp-moses">Give to Camp Moses</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-					</div>
+<section class="section section-teal ways">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Three ways to get involved</h2>
+      <p>Whatever you can give, GIFT's work depends on people like you.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card"><span class="num">1</span><h3>Give</h3><p>Give to GIFT's general fund or to a missionary or project. Every Canadian gift receives an official tax receipt.</p><a class="btn btn-give" href="/donate">Donate</a></div>
+      <div class="card"><span class="num">2</span><h3>Pray</h3><p>Join our prayer partners and receive news and prayer requests from our missionaries.</p><a class="btn btn-primary" href="/prayer">Become a prayer partner</a></div>
+      <div class="card"><span class="num">3</span><h3>Engage</h3><p>Join a mission team, apply to serve as a missionary, or invite GIFT to speak at your church or group.</p><a class="btn btn-primary" href="/apply">Apply to serve</a></div>
+    </div>
+  </div>
+</section>
 
-				</section>
+<section class="section section-cream">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Latest news</h2>
+    </div>
+    <div class="grid grid-3">
+      <a class="card card-link" href="/news/christmas-2026">
+        <img class="card-img" src="/images/campmoses/scholarship.jpg" alt="Ashley with her school medals">
+        <div class="card-body"><p class="card-meta">December 2026</p><h3>Christmas newsletter 2026</h3><p>A Christmas letter from Kuya Gerry, news from Camp Moses and ways to give.</p></div>
+      </a>
+      <a class="card card-link" href="/news/gift-newsletter-december-2025.pdf">
+        <img class="card-img" src="/images/site/kids-by-kubo.jpg" alt="Children at a camp program">
+        <div class="card-body"><p class="card-meta">December 2025</p><h3>2025 milestones review (PDF)</h3><p>Highlights from GIFT's work in 2025.</p></div>
+      </a>
+      <a class="card card-link" href="/blog-responding-to-super-typhoon-haiyan">
+        <img class="card-img" src="/images/site/story-patients.jpg" alt="Patients waiting to be seen by the GIFT medical team">
+        <div class="card-body"><p class="card-meta">Mission trip story</p><h3>Responding to Super Typhoon Haiyan</h3><p>How a 10-person medical team brought care to families after the typhoon.</p></div>
+      </a>
+    </div>
+    <div class="btn-row"><a class="btn btn-outline" href="/news/">All news and newsletters</a></div>
+  </div>
+</section>
 
-			<!-- Main -->
-				<article id="main">
+<section class="section">
+  <div class="wrap feature reverse">
+    <img src="/images/gerry-falco.jpg" alt="Gerry Falco, Executive Director of GIFT Canada" style="aspect-ratio:1/1;max-width:440px;justify-self:center">
+    <div>
+      <h2>Led by Gerry Falco</h2>
+      <p class="lead">Gerry Falco serves as Executive Director of GIFT Canada, guiding it with compassion, integrity and a heart for community transformation.</p>
+      <p>He leads the planning of outreach, medical missions and family programs, working with volunteers, partners and supporters to bring practical care and hope to vulnerable communities.</p>
+      <div class="btn-row"><a class="btn btn-outline" href="/about">About GIFT</a></div>
+    </div>
+  </div>
+</section>
 
-					<header class="special container">
-						<span class="icon solid fa-hand-holding-heart"></span>
-						<div style="padding:56.25% 0 0 0;position:relative;">
-							<iframe 
-								src="https://www.youtube.com/embed/tX01XfT1IQc?si=zh27kDsgekset52q&autoplay=1&mute=1"
-								style="position:absolute;top:0;left:0;width:100%;height:100%;"
-								frameborder="0"
-								allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-								referrerpolicy="strict-origin-when-cross-origin"
-								allowfullscreen
-								title="YouTube video player">
-							</iframe>
-						</div>
-						<p><h2><b>G</b>ateway <b>I</b>nternational <b>F</b>ellowship of <b>T</b>oronto</h2></p>
-						<br />
-						<ul class="buttons">
-							<li><a href="/donate" class="button">Donate Now</a></li>
-							<li><a href="/get-involved" class="button">Get Involved</a></li>
-						</ul>
-					</header>
-
-					<!-- What's new (2026-12 refresh) -->
-						<section id="whats-new" class="wrapper style1 container special whats-new">
-							<header class="major">
-								<h2><strong>What's New</strong></h2>
-								<p class="whats-new-kicker">At Camp Moses in Tapaz, Capiz, Philippines, 2025-26</p>
-							</header>
-							<h3 class="whats-new-title">Animals ready for adoption</h3>
-							<p>Qualified farmers in Tapaz, Capiz can now adopt these animals to start or grow their own livelihood.</p>
-							<div class="row gtr-50 whats-new-cards">
-								<div class="col-4">
-									<div class="whats-new-card">
-										<img src="./images/campmoses/ducks.jpg" alt="Egg-laying ducks at Camp Moses" class="image-fit">
-										<p class="whats-new-num">285</p>
-										<p class="whats-new-label">egg-laying ducks</p>
-									</div>
-								</div>
-								<div class="col-4">
-									<div class="whats-new-card">
-										<img src="./images/campmoses/chickens.jpg" alt="Native laying hens at Camp Moses" class="image-fit">
-										<p class="whats-new-num">100</p>
-										<p class="whats-new-label">native laying hens</p>
-									</div>
-								</div>
-								<div class="col-4">
-									<div class="whats-new-card">
-										<img src="./images/campmoses/goats.jpg" alt="Goats for breeding at Camp Moses" class="image-fit">
-										<p class="whats-new-num">6</p>
-										<p class="whats-new-label">goats for breeding</p>
-									</div>
-								</div>
-							</div>
-							<div class="row gtr-50 whats-new-scholarship">
-								<div class="col-5 col-12-narrower">
-									<img src="./images/campmoses/scholarship.jpg" alt="Ashley with her school medals" class="image-fit">
-								</div>
-								<div class="col-7 col-12-narrower">
-									<h3 class="whats-new-title">Education scholarship</h3>
-									<p>Congratulations, Ashley! She received a Grade 7 scholarship, generously sponsored by friends of GIFT, to help her continue her studies.</p>
-								</div>
-							</div>
-							<ul class="buttons">
-								<li><a href="https://campmoses.org" class="button" target="_blank" rel="noopener">Visit Camp Moses</a></li>
-								<li><a href="/donate" class="button primary">Support this work</a></li>
-							</ul>
-						</section>
-
-					<!-- One -->
-						<section class="wrapper style2 container special-alt">
-							<div class="row gtr-50">
-								<div class="col-8 col-12-narrower">
-
-									<header>
-										<h3>Every individual is created by God with the rights and privileges to reach their full potential with dignity and respect and to make a positive impact on their family, community and country.</h3>
-									</header>
-									<p>GIFT is dedicated to nurturing the well-being of all individuals, focusing on those less fortunate, to foster growth in body, mind, soul, and spirit. We aim to uplift families and build a stronger community.</p>
-									<ul>
-										<li><strong><u>Health</u>:</strong> Offering medical and dental care, eye exams, health education, and improved access to clean water and sanitation.</li>
-										<li><strong><u>Organic Farming</u>:</strong> Educating on organic practices, establishing a model farm, and providing micro-financing for farmers.</li>
-										<li><strong><u>Church</u>:</strong> Creating a local church for spiritual growth and community support.</li>
-										<li><strong><u>Education</u>:</strong> Providing sponsorships, supplies for children, adult education, and support for local teachers.</li>
-									</ul>
-									<footer>
-										<ul class="buttons">
-											<li><a href="/mission" class="button">Learn More</a></li>
-										</ul>
-									</footer>
-
-								</div>
-								<div class="col-4 col-12-narrower imp-narrower">
-									<header>
-										<h2><strong>Our Mission & Vision</strong></h2>
-									</header>
-								</div>
-							</div>
-						</section>
-
-						
-						<!-- Two -->
-						<section class="wrapper style1 container special">
-							<div class="row">
-								<div class="col-4 col-12-narrower">
-
-									<section class="">
-										<img src="./images/banner1.jpg" alt="GIFT Canada food distribution and organic farming initiative" class="image-fit">
-										<header>
-											<h3><b>Food Distribution</b></h3>
-										</header>
-										<h4>Hoping to introduce organic farming to fight hunger and climate change</h4>
-									</section>
-
-								</div>
-								<div class="col-4 col-12-narrower">
-
-									<section>
-										<img src="./images/banner2.jpg" alt="GIFT Canada education support and school supplies program" class="image-fit">
-										<header>
-											<h3><b>Education</b></h3>
-										</header>
-										<h4>"An ounce of prevention is worth a pound of cure"</h4>
-									</section>
-
-								</div>
-								<div class="col-4 col-12-narrower">
-
-									<section>
-										<img src="./images/banner3.jpg" alt="GIFT Canada house construction and community development project" class="image-fit">
-										<header>
-											<h3><b>House Construction</b></h3>
-										</header>
-										<h4>Improve the health condition of a family up to 40%</h4>
-									</section>
-
-								</div>
-							</div>
-						</section>
-
-					<!-- Executive Director -->
-						<section id="general-director" class="wrapper style3 container special-alt">
-							<div class="row gtr-50">
-								<div class="col-4 col-12-narrower">
-									<section>
-										<img src="./images/gerry-falco.jpg" alt="Gerry Falco, Executive Director of GIFT Canada" class="image-fit">
-									</section>
-								</div>
-								<div class="col-8 col-12-narrower">
-									<header>
-										<h2><strong>Meet Our Executive Director</strong></h2>
-										<h3>Gerry Falco</h3>
-									</header>
-									<p>Gerry Falco serves as Executive Director of GIFT Canada, helping guide the organization with compassion, integrity, and a heart for community transformation. His leadership supports the planning and delivery of outreach initiatives, medical missions, and family-centered programs that reflect GIFT's commitment to hope and dignity.</p>
-									<p>Working with volunteers, partners, and supporters, Gerry continues to champion practical care for vulnerable communities abroad.</p>
-									<ul class="buttons">
-										<li><a href="#cta" class="button scrolly">Connect With Us</a></li>
-									</ul>
-								</div>
-							</div>
-						</section>
-
-					<!-- Our history: three recent mission trips here, all videos on /history (2026-12) -->
-						<section id="videos" class="wrapper style3 container special">
-							<header class="major">
-								<h2><strong>Our Work Since 2006</strong></h2>
-							</header>
-							<p>Our teams have served in the Philippines, Guatemala and northern Manitoba: medical missions, typhoon relief, school supplies and more.</p>
-							<div class="row">
-								<div class="col-4 col-12-narrower">
-									<section>
-										<div class="video-thumbnail">
-											<a href="https://www.youtube.com/watch?v=G2jwl3DKQZk" target="_blank" rel="noopener noreferrer">
-												<img src="https://img.youtube.com/vi/G2jwl3DKQZk/0.jpg" alt="GIFT School Supplies for the Philippines">
-												<i class="fa fa-play-circle play-button"></i>
-											</a>
-										</div>
-										<header>
-											<h3>GIFT Giving School Supplies - Philippines Mission Trip 2018</h3>
-										</header>
-									</section>
-								</div>
-								<div class="col-4 col-12-narrower">
-									<section>
-										<div class="video-thumbnail">
-											<a href="https://www.youtube.com/watch?v=fziBLdgSuFs" target="_blank" rel="noopener noreferrer">
-												<img src="https://img.youtube.com/vi/fziBLdgSuFs/0.jpg" alt="GIFT - Cross Lake, Manitoba - Mission Trip, Summer 2017">
-												<i class="fa fa-play-circle play-button"></i>
-											</a>
-										</div>
-										<header>
-											<h3>GIFT - Cross Lake, Manitoba - Mission Trip, Summer 2017</h3>
-										</header>
-									</section>
-								</div>
-								<div class="col-4 col-12-narrower">
-									<section>
-										<!-- Video Link Container -->
-										<div class="video-thumbnail">
-											<a href="https://www.youtube.com/watch?v=zgFGHqkEi0U" target="_blank" rel="noopener noreferrer">
-												<img src="https://img.youtube.com/vi/zgFGHqkEi0U/0.jpg" alt="Philippine Typhoon Relief Medical Mission – Jan-Feb 2014">
-												<i class="fa fa-play-circle play-button"></i>
-											</a>
-										</div>										
-										<header>
-											<h3>Philippine Typhoon Relief Medical Mission – Jan-Feb 2014</h3>
-										</header>
-									</section>
-								</div>
-							</div>
-							<ul class="buttons">
-								<li><a href="/history" class="button">See all mission trip videos</a></li>
-							</ul>
-						</section>
-
-						<!-- Newsletters -->
-						<section id="newsletters" class="wrapper style3 container special">
-							<header class="major">
-								<h2><strong>Newsletters</strong></h2>
-							</header>
-							<div class="row">
-								<div class="col-6 col-12-narrower newsletter-col">
-									<section class="newsletter-card">
-										<header>
-											<h3>Christmas 2026</h3>
-											<p class="newsletter-date">December 2026</p>
-										</header>
-										<p>A Christmas letter from Kuya Gerry, the Camp Moses animal and scholarship projects, and ways to give.</p>
-										<ul class="buttons newsletter-actions">
-											<li><a href="/news/christmas-2026" class="button">Read it</a></li>
-										</ul>
-									</section>
-								</div>
-								<div class="col-6 col-12-narrower newsletter-col">
-									<section class="newsletter-card">
-										<header>
-											<h3>2025 Milestones Review</h3>
-											<p class="newsletter-date">December 2025</p>
-										</header>
-										<p>Highlights from GIFT's work in 2025.</p>
-										<ul class="buttons newsletter-actions">
-											<li><a href="/news/gift-newsletter-december-2025.pdf" class="button" target="_blank" rel="noopener">Open (PDF)</a></li>
-										</ul>
-									</section>
-								</div>
-							</div>
-							<ul class="buttons">
-								<li><a href="/newsletters" class="button">All newsletters</a></li>
-							</ul>
-						</section>
-
-						<!-- Blog Posts -->
-						<section id="blogs" class="wrapper style3 container special">
-
-							<header class="major">
-								<h2><strong>Blog Posts</strong></h2>
-							</header>
-
-							<div class="row">
-								<div class="col-6 col-12-narrower">
-
-									<section>
-										<!-- Video Link Container -->
-										<div class="video-thumbnail image-fit">
-											<a href="/blog-responding-to-super-typhoon-haiyan">
-												<img src="./images/blog-responding-to-super-typhoon-haiyan/gift.png" alt="GIFT Canada typhoon relief mission in the Philippines">
-											</a>
-										</div>
-										<header>
-											<a href="/blog-responding-to-super-typhoon-haiyan">
-												<h3>GIFT to the Philippines "Responding to Super Typhoon Haiyan"</h3>
-											</a>
-										</header>
-									</section>
-
-								</div>
-							</div>
-
-							<!-- <footer class="major">
-								<ul class="buttons">
-									<li><a href="#" class="button">See More</a></li>
-								</ul>
-							</footer> -->
-
-						</section>
-
-				</article>
-
-			<!-- CTA -->
-				<section id="cta">
-
-					<header>
-						<h2><strong>We appreciate your support!</strong></h2>
-						<ul class="buttons">
-							<li><a href="/donate" class="button primary">DONATE NOW</a></li>
-							<li><a href="/get-involved" class="button primary">Get involved</a></li>
-						</ul>
-					</header>
-					<hr>
-					<footer class="contact-sample">
-						<div class="contact-sample-card">
-							<h2><strong>Contact Us</strong></h2>
-							<p class="contact-sample-subtitle">We'd love to hear from you and answer any questions.</p>
-
-							<div class="contact-sample-item">
-								<span class="contact-sample-icon"><i class="fas fa-mobile-alt"></i></span>
-								<div>
-									<p class="contact-sample-label">Phone</p>
-									<a href="tel:+14165779456"><strong>416-577-9456</strong></a>
-								</div>
-							</div>
-
-							<div class="contact-sample-item">
-								<span class="contact-sample-icon"><i class="fas fa-envelope"></i></span>
-								<div>
-									<p class="contact-sample-label">Email</p>
-									<a href="mailto:gifttoronto.org@gmail.com"><strong>gifttoronto.org@gmail.com</strong></a>
-								</div>
-							</div>
-
-							<div class="contact-sample-item contact-sample-item-address">
-								<span class="contact-sample-icon"><i class="fas fa-map-marker-alt"></i></span>
-								<div>
-									<p class="contact-sample-label">Address</p>
-									<p class="contact-sample-address"><strong>27 Coltman Crescent, Toronto, ON M1B 2A3</strong></p>
-								</div>
-							</div>
-						</div>
-					</footer>
-
-					<!-- Subscribe form: sign-ups go to Sender through campmoses.org/api/subscribe (2026-12) -->
-					<div id="subscribe" class="subscribe-box">
-						<h4>Be Part of the Story</h4>
-						<p>Get mission stories, Camp Moses news and other updates from GIFT Canada by email.</p>
-						<form id="subscribe-form" novalidate>
-							<input type="email" name="email" aria-label="Email address" placeholder="Enter your email" autocomplete="email" required>
-							<button type="submit" class="button primary">Subscribe for Updates</button>
-						</form>
-						<p class="subscribe-msg" role="status" aria-live="polite"></p>
-						<p class="subscribe-note">We respect your privacy. Unsubscribe at any time.</p>
-					</div>
-				</section>
-
-			<!-- Trust Signals -->
-				<section class="wrapper style2 container special-alt">
-					<div class="row gtr-50">
-						<div class="col-12 col-12-narrower">
-							<header>
-								<h2><strong>Registered Canadian Charity</strong></h2>
-							</header>
-							<p>GIFT Canada is a registered Canadian charity dedicated to transparency and accountability. Your donations help us continue our mission of providing humanitarian aid, medical care, and disaster relief to communities in need.</p>
-							<div class="row">
-								<div class="col-6 col-12-narrower">
-									<h3><strong>Our Impact</strong></h3>
-									<ul>
-										<li><strong>20+ Years</strong> of service since 2006</li>
-										<li><strong>Thousands</strong> of patients served in medical missions</li>
-										<li><strong>Multiple Countries</strong> including Philippines, Guatemala, and Canada</li>
-										<li><strong>100% Volunteer</strong> Board of Directors</li>
-									</ul>
-								</div>
-								<div class="col-6 col-12-narrower">
-									<h3><strong>Areas of Focus</strong></h3>
-									<ul>
-										<li>Medical & Dental Care</li>
-										<li>Disaster Relief</li>
-										<li>Education Support</li>
-										<li>Community Development</li>
-									</ul>
-								</div>
-							</div>
-						</div>
-					</div>
-				</section>
-
-			<!-- Footer -->
-				<footer id="footer">
-
-					<!-- <ul class="icons">
-						<li><a href="#" class="icon brands circle fa-twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="#" class="icon brands circle fa-facebook-f"><span class="label">Facebook</span></a></li>
-					</ul> -->
-					<nav id="nav-footer">
-						<ul>
-							<li><a class="scrolly" href="#main">About Us</a></li>
-							<li><a href="/donate">Donate</a></li>
-							<li><a href="/newsletters">Newsletters</a></li>
-							<li><a href="https://campmoses.org" target="_blank" rel="noopener">Camp Moses</a></li>
-							<li><a href="/history">Our History</a></li>
-							<li><a class="scrolly" href="#cta">Contact</a></li>
-						</ul>
-					</nav>
-
-					<ul class="copyright">
-						<li>&copy; <span class="copyright-year">2026</span> GIFT Canada (Gateway International Fellowship of Toronto)</li>
-						<li>Registered Canadian charity no. 867022022 RR 0001</li>
-						<li>Camp Moses in Tapaz, Capiz is a GIFT Canada project</li>
-					</ul>
-
-				</footer>
-
-		</div>
-
-		<!-- Scripts -->
-			<script src="./assets/js/jquery.min.js"></script>
-			<script src="./assets/js/jquery.dropotron.min.js"></script>
-			<script src="./assets/js/jquery.scrolly.min.js"></script>
-			<script src="./assets/js/jquery.scrollex.min.js"></script>
-			<script src="./assets/js/browser.min.js"></script>
-			<script src="./assets/js/breakpoints.min.js"></script>
-			<script src="./assets/js/util.js"></script>
-			<script src="./assets/js/main.js"></script>
-			<script>
-			(function () {
-				var f = document.getElementById('subscribe-form');
-				if (!f) return;
-				var msg = document.querySelector('#subscribe .subscribe-msg');
-				f.addEventListener('submit', function (e) {
-					e.preventDefault();
-					var email = f.email.value.trim();
-					if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = 'Please enter a valid email address.'; msg.className = 'subscribe-msg error'; return; }
-					var btn = f.querySelector('button'); btn.disabled = true; btn.textContent = 'Subscribing...';
-					fetch('https://www.campmoses.org/api/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: email }) })
-						.then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
-						.then(function (res) {
-							if (res.ok) { msg.textContent = 'Thank you! You are on our list. Watch your inbox for news from GIFT.'; msg.className = 'subscribe-msg ok'; f.reset(); }
-							else { msg.textContent = (res.d && res.d.error) || 'We could not subscribe you right now. Please try again.'; msg.className = 'subscribe-msg error'; }
-						})
-						.catch(function () { msg.textContent = 'We could not subscribe you right now. Please try again.'; msg.className = 'subscribe-msg error'; })
-						.then(function () { btn.disabled = false; btn.textContent = 'Subscribe for Updates'; });
-				});
-			})();
-			</script>
-	</body>
-</html>
+<section class="section section-sand" id="contact">
+  <div class="wrap grid grid-2" style="align-items:start">
+    <div>
+      <h2>Contact us</h2>
+      <p class="lead">We'd love to hear from you and answer any questions.</p>
+      <ul class="contact-list">
+        <li><strong>Phone</strong><a href="tel:+1{{ site.phone | remove: '-' }}">{{ site.phone }}</a></li>
+        <li><strong>Email</strong><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        <li><strong>Address</strong>{{ site.address }}</li>
+      </ul>
+    </div>
+    <div class="signup-box" id="subscribe" style="background:#fff">
+      <h2>Get GIFT updates</h2>
+      <p>News, stories and prayer requests from our missionaries, a few times a year.</p>
+      {% include subscribe.html id="home" button="Sign up" %}
+    </div>
+  </div>
+</section>

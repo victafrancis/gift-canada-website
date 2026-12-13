@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign page_title = page.title | default: site.tagline %}
+  <title>{% if page.url == "/" %}GIFT Canada | {{ site.tagline }}{% else %}{{ page_title }} | GIFT Canada{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | strip_newlines | strip }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace: '.html', '' | replace: '/index', '/' }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page_title }} | GIFT Canada">
+  <meta property="og:description" content="{{ page.description | default: site.description | strip_newlines | strip }}">
+  <meta property="og:image" content="{{ site.url }}{{ page.og_image | default: '/images/site/team.jpg' }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url | replace: '.html', '' }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon_io/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/favicon_io/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site/site.css?v=1">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"NGO","name":"GIFT Canada (Gateway International Fellowship of Toronto)","url":"{{ site.url }}","logo":"{{ site.url }}/images/gift-logo.png","email":"{{ site.email }}","telephone":"+1-{{ site.phone }}","address":{"@type":"PostalAddress","streetAddress":"27 Coltman Crescent","addressLocality":"Toronto","addressRegion":"ON","postalCode":"M1B 2A3","addressCountry":"CA"}}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  {% include header.html %}
+  <main id="main">
+    {{ content }}
+  </main>
+  {% include footer.html %}
+  <script src="/assets/site/site.js?v=1" defer></script>
+</body>
+</html>
