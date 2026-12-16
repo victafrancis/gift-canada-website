@@ -1,4 +1,5 @@
 ---
+published: false  # Gerry 12-16: not a missionary; hidden for now
 # One missionary = one file like this. The file name becomes the web address:
 # arnold-payas.md -> giftcanada.org/missionaries/arnold-payas/
 name: Pastor Arnold Payas
