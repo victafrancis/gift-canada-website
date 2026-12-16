@@ -10,7 +10,7 @@ description: GIFT Canada is a registered Canadian Christian charity. Meet our mi
     <p>GIFT Canada is a Canadian Christian charity. Since 2006 our missionaries and volunteer teams have brought health care, food, education and the good news of Jesus to families in need.</p>
     <div class="btn-row">
       <a class="btn btn-give btn-lg" href="/donate">Give to GIFT</a>
-      <a class="btn btn-light btn-lg" href="/missionaries/">Meet our missionaries</a>
+      <a class="btn btn-light btn-lg" href="/about">About GIFT</a>
     </div>
   </div>
 </section>
@@ -27,26 +27,19 @@ description: GIFT Canada is a registered Canadian Christian charity. Meet our mi
 <section class="section">
   <div class="wrap">
     <div class="section-head">
-      <h2>Meet our missionaries</h2>
-      <p>GIFT is growing. These are the people we send and support. Each one has a page where you can learn about their work, pray for them and give toward their ministry.</p>
+      <h2>Meet our General Director</h2>
     </div>
-    <div class="grid grid-3">
-      {% for m in missionaries %}
-      <a class="card card-link mcard" href="{{ m.url }}">
-        <img class="card-img" src="{{ m.photo }}" alt="{{ m.name }}">
-        <div class="card-body">
-          <h3>{{ m.name }}</h3>
-          <p>{{ m.summary }}</p>
-          <span class="btn btn-outline">Read more and support</span>
-        </div>
-      </a>
-      {% endfor %}
-      <div class="card mcard-soon">
-        <h3>More missionaries joining soon</h3>
-        <p>New missionaries are joining GIFT. Their stories will appear here as they begin.</p>
-        <a class="btn btn-outline" href="/apply">Become a GIFT missionary</a>
+    <div class="feature">
+      <img src="/images/gerry-falco.jpg" alt="Gerry Falco, General Director of GIFT Canada" style="aspect-ratio:1/1;max-width:440px;justify-self:center">
+      <div>
+        <h3>Gerry Falco</h3>
+        <p class="lead">Gerry Falco leads GIFT Canada with compassion, integrity and a heart for community transformation.</p>
+        <p>He leads the planning of outreach, medical missions and family programs, working with volunteers, partners and supporters to bring practical care and hope to vulnerable communities.</p>
+        <div class="btn-row"><a class="btn btn-outline" href="/about">About GIFT</a></div>
       </div>
     </div>
+    <div class="video" style="max-width:880px;margin:2.5rem auto 0"><iframe src="https://www.youtube-nocookie.com/embed/tX01XfT1IQc" title="GIFT Mission Work" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <p class="video-title" style="text-align:center">GIFT Mission Work</p>
   </div>
 </section>
 
@@ -130,13 +123,27 @@ description: GIFT Canada is a registered Canadian Christian charity. Meet our mi
 </section>
 
 <section class="section">
-  <div class="wrap feature reverse">
-    <img src="/images/gerry-falco.jpg" alt="Gerry Falco, Executive Director of GIFT Canada" style="aspect-ratio:1/1;max-width:440px;justify-self:center">
-    <div>
-      <h2>Led by Gerry Falco</h2>
-      <p class="lead">Gerry Falco serves as Executive Director of GIFT Canada, guiding it with compassion, integrity and a heart for community transformation.</p>
-      <p>He leads the planning of outreach, medical missions and family programs, working with volunteers, partners and supporters to bring practical care and hope to vulnerable communities.</p>
-      <div class="btn-row"><a class="btn btn-outline" href="/about">About GIFT</a></div>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Meet our missionaries</h2>
+      <p>GIFT is growing. Each missionary we send will have a page here where you can learn about their work, pray for them and give toward their ministry.</p>
+    </div>
+    <div class="grid grid-3">
+      {% for m in missionaries %}
+      <a class="card card-link mcard" href="{{ m.url }}">
+        <img class="card-img" src="{{ m.photo }}" alt="{{ m.name }}">
+        <div class="card-body">
+          <h3>{{ m.name }}</h3>
+          <p>{{ m.summary }}</p>
+          <span class="btn btn-outline">Read more and support</span>
+        </div>
+      </a>
+      {% endfor %}
+      <div class="card mcard-soon">
+        <h3>More missionaries joining soon</h3>
+        <p>New missionaries are joining GIFT. Their stories will appear here as they begin.</p>
+        <a class="btn btn-outline" href="/apply">Become a GIFT missionary</a>
+      </div>
     </div>
   </div>
 </section>
