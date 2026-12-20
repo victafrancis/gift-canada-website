@@ -14,6 +14,9 @@ mailing_address: "27 Coltman Cres., Scarborough, Ontario, Canada M1B 2A3"
 canadahelps: https://www.canadahelps.org/en/charities/gateway-international-fellowship-of-toronto/
 paypal_button_id: LJMSQ2AQDEALC
 subscribe_api: https://www.campmoses.org/api/subscribe
+# Donate page: true shows "Choose where your gift goes" (general fund, each missionary, Camp Moses).
+# Off while GIFT's work is Camp Moses; turn on once there are missionaries to give to.
+show_gift_choices: false
 
 # Each missionary is one file in _missionaries/ (see README-missionaries.md)
 collections:
