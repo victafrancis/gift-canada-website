@@ -217,6 +217,7 @@ details p { margin: .7rem 0 0; color: var(--muted); }
 .subscribe-form { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1rem; }
 .subscribe-form input[type="email"] { flex: 1 1 18rem; min-height: 56px; padding: 0 1.1rem; font-size: 1.15rem; border: 2px solid var(--line); border-radius: 10px; font-family: var(--sans); color: var(--ink); background: #fff; }
 .subscribe-form input[type="email"]:focus { border-color: var(--teal); outline: none; box-shadow: 0 0 0 3px var(--teal-soft); }
+.hp-field { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 .subscribe-msg { flex-basis: 100%; margin: 0; font-weight: 700; min-height: 1.5em; }
 .subscribe-msg.ok { color: #1d6b3a; } .subscribe-msg.error { color: var(--red-dark); }
 .section-teal .subscribe-msg.ok { color: #c7f0d6; } .section-teal .subscribe-msg.error { color: #ffd4cf; }
